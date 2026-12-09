@@ -1,0 +1,8 @@
+company,year,period,metric,code,label_zh,label_en,concept,context,raw_twd_thousands,unit,source
+2317,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,8103104763,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2317&SYEAR=2025&SSEASON=4&REPORT_ID=C
+3231,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,2186522636,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=3231&SYEAR=2025&SSEASON=4&REPORT_ID=C
+2382,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,2123689447,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2382&SYEAR=2025&SSEASON=4&REPORT_ID=C
+4938,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,1117160381,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=4938&SYEAR=2025&SSEASON=4&REPORT_ID=C
+6669,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,950663310,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=6669&SYEAR=2025&SSEASON=4&REPORT_ID=C
+2324,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,757513030,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2324&SYEAR=2025&SSEASON=4&REPORT_ID=C
+2356,2025,FY,revenue,4000,營業收入合計,Total operating revenue,ifrs-full:Revenue,From20250101To20251231,691190326,"TWD 1,000",https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2356&SYEAR=2025&SSEASON=4&REPORT_ID=C
