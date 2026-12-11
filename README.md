@@ -82,4 +82,4 @@ python validate.py
 
 驗證程式檢查全部識別鍵、日期天數、來源加總、六個基期、十二組 CCC 與 FCF 拆解。另以每家公司 2025 全年與 2026 前三季報表的營收、OCF、設備支出作獨立抽查。部署設定為分支 `main`、入口 `app.py`、Python 3.12。
 
-![前三季 Dashboard，本機瀏覽器實際畫面](docs/nine-month_eng.png)
+![前三季 Dashboard，本機瀏覽器實際畫面](docs/nine-month.png)

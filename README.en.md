@@ -4,7 +4,7 @@
 
 **Publication status**　The dashboard runs locally. The GitHub repository creation page requires sign-in. Public repository creation, Community Cloud deployment and signed-out verification are pending.
 
-![Annual dashboard, captured from the running app](docs/annual.png)
+![Annual dashboard, captured from the running app](docs/annual_eng.png)
 
 ## Findings
 
