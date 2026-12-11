@@ -74,4 +74,4 @@ python validate.py
 
 Validation checks keys, period days, source aggregation, six baselines and both bridges for all 12 changes. Independent spot checks compare reported revenue, OCF and PPE purchases for all three issuers in FY 2025 and 9M 2026. Community Cloud settings are branch `main`, entry point `app.py`, Python 3.12.
 
-![Nine-month dashboard, captured from the running app](docs/nine-month.png)
+![Nine-month dashboard, captured from the running app](docs/nine-month_eng.png)
